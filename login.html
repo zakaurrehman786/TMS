@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - TMS</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <!-- Header/Navbar copied from index.html -->
+  <nav class="navbar">
+    <div class="navbar-left">
+      <a href="index.html" class="logo" style="text-transform:uppercase;">TMS</a>
+    </div>
+    <div class="navbar-right">
+  <a href="dashboard.html" class="nav-link">Dashboard</a>
+  <a href="features.html" class="nav-link">Features</a>
+  <a href="contact.html" class="nav-link">Contact Us</a>
+  <a href="pricing.html" class="nav-link">Pricing</a>
+  <a href="login.html" class="nav-link login-signup">Login/Signup</a>
+    </div>
+  </nav>
+
+  <main class="login-main">
+    <div class="login-container">
+      <div class="login-visual">
+    <img src="test.png" alt="Timetable Illustration" />
+      </div>
+      <div class="login-form-wrap">
+        <h2 class="login-title">TMS</h2>
+        <div class="login-sub">Plan Smart. Learn Better.</div>
+        <h3 class="login-welcome">Welcome to Your<br>Timetable Manager</h3>
+        <p class="login-desc">Log in to manage your schedule or sign up to get started.</p>
+        <div class="login-tabs">
+          <button class="tab active" id="loginTab">Login</button>
+          <button class="tab" id="signupTab">Sign Up</button>
+        </div>
+        <form class="login-form" id="loginForm">
+          <input type="text" placeholder="Email or Username" required />
+          <input type="password" placeholder="Password" required />
+          <div class="login-options">
+            <a href="#" class="forgot">Forgot password?</a>
+          </div>
+          <button type="submit" class="login-continue">Continue</button>
+        </form>
+        <form class="signup-form" id="signupForm" style="display:none;">
+          <input type="text" placeholder="Full Name" required />
+          <input type="email" placeholder="Email" required />
+          <input type="text" placeholder="Username" required />
+          <input type="password" placeholder="Password" required />
+          <input type="password" placeholder="Confirm Password" required />
+          <button type="submit" class="login-continue">Sign Up</button>
+        </form>
+        <div class="login-or">or</div>
+        <div class="login-socials">
+          <button class="social-btn google" title="Continue with Google"></button>
+          <button class="social-btn microsoft" title="Continue with Microsoft"></button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <a href="index.html" class="footer-brand" style="text-transform:uppercase;">TMS</a>
+      <div class="footer-links">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="features.html">Features</a>
+  <a href="contact.html">Contact</a>
+  <a href="pricing.html">Pricing</a>
+      </div>
+      <div class="footer-copy">&copy; 2025 tms. All rights reserved.</div>
+    </div>
+  </footer>
+  <script src="./src/login.js"></script>
+</body>
+</html>
